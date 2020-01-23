@@ -1,0 +1,1 @@
+[Head to the next section ===>](https://github.com/x0Z3ro0x/DKG-MC-Server/wiki/Joining-the-Server)
